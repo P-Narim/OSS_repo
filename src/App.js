@@ -7,6 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
+          내이름은 박나림이다 우하하!
           Edit <code>src/App.js</code> and save to reload.
         </p>
         <a
